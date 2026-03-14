@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="ClearPool — UX Case Study by Eduardo Ventura. Pool service website UX redesign." />
+  <title>ClearPool — Case Study | Eduardo Ventura</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/animations.css" />
+  <link rel="stylesheet" href="../css/style.css" />
+  <style>
+    .cs-accent { color: #0ea5e9; }
+    .cs-accent-bg { background: rgba(14,165,233,0.08); border-color: rgba(14,165,233,0.2); }
+    .cs-hero { background: linear-gradient(135deg, rgba(14,165,233,0.06) 0%, rgba(0,229,255,0.04) 100%); }
+    .cs-result { border-color: rgba(14,165,233,0.2); background: rgba(14,165,233,0.04); }
+    .cs-result__value { color: #0ea5e9; }
+    .cs-quote { border-left-color: #0ea5e9; background: rgba(14,165,233,0.06); }
+  </style>
+</head>
+<body>
+
+  <div class="cursor" id="cursor" aria-hidden="true"></div>
+  <div class="cursor-follower" id="cursor-follower" aria-hidden="true"></div>
+
+  <nav class="nav scrolled" id="nav" role="navigation" aria-label="Main navigation">
+    <div class="nav__container">
+      <a href="../index.html" class="nav__logo" aria-label="Back to portfolio">
+        <span class="nav__logo-dot" aria-hidden="true"></span>
+        <span>EV</span>
+      </a>
+      <div style="display:flex; align-items:center; gap:16px;">
+        <a href="../index.html#work" class="btn btn--outline" style="font-size:0.82rem; padding:8px 18px;">← All Work</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section class="cs-hero section" style="padding-top: calc(var(--nav-h) + 40px);">
+    <div class="hero__bg-orbs" aria-hidden="true">
+      <div class="orb orb--1" style="background:#0ea5e9;"></div>
+      <div class="orb orb--2"></div>
+    </div>
+    <div class="container">
+      <a href="../index.html#work" class="cs-back">
+        <svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M11 7H3M6 3L2 7l4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        Back to work
+      </a>
+      <div class="cs-hero__meta">
+        <span class="tag">Web Design</span>
+        <span class="tag">UX Redesign</span>
+        <span class="tag">Conversion Rate Optimization</span>
+        <span class="tag">Heuristic Evaluation</span>
+      </div>
+      <h1 class="cs-hero__title">ClearPool</h1>
+      <p class="cs-hero__desc">
+        Full UX redesign of a pool maintenance company website — transforming an outdated,
+        high-bounce site into a trust-building, conversion-focused booking experience.
+      </p>
+      <div class="cs-hero__stats" role="list" aria-label="Project outcomes">
+        <div role="listitem">
+          <span class="cs-stat__value cs-accent">65%</span>
+          <span class="cs-stat__label">Bounce rate reduction</span>
+        </div>
+        <div role="listitem">
+          <span class="cs-stat__value cs-accent">3×</span>
+          <span class="cs-stat__label">Quote requests</span>
+        </div>
+        <div role="listitem">
+          <span class="cs-stat__value cs-accent">2 min</span>
+          <span class="cs-stat__label">Booking flow time</span>
+        </div>
+        <div role="listitem">
+          <span class="cs-stat__value cs-accent">8 wks</span>
+          <span class="cs-stat__label">Project duration</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Content -->
+  <main class="cs-content" id="main-content">
+    <div class="container" style="max-width: 860px;">
+
+      <!-- Overview -->
+      <section class="cs-section reveal-up" aria-labelledby="overview-heading">
+        <span class="cs-section__label">Overview</span>
+        <h2 class="cs-section__title" id="overview-heading">The Brief</h2>
+        <div class="cs-section__body">
+          <p>
+            ClearPool is a local pool maintenance company with 8 years of service and strong client retention —
+            but their website told a different story. Built in 2017, it had a 74% bounce rate, no mobile
+            optimization, unclear service offerings, and a contact form that generated less than 5 quote
+            requests per month.
+          </p>
+          <p>
+            The owner came to me with a simple goal: <strong>"Make our website actually bring in new customers."</strong>
+            What started as a visual refresh became a full UX strategy overhaul.
+          </p>
+        </div>
+        <div class="cs-grid-2" style="margin-top:32px;">
+          <div class="cs-card glass-card">
+            <h4>My Role</h4>
+            <p>Solo UX Designer — heuristic evaluation, user research, IA, wireframes, responsive design, and developer handoff.</p>
+          </div>
+          <div class="cs-card glass-card">
+            <h4>Timeline &amp; Tools</h4>
+            <p>8 weeks · Figma, Google Analytics, Hotjar (heatmaps), Typeform (customer survey)</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Problem -->
+      <section class="cs-section reveal-up" aria-labelledby="problem-heading">
+        <span class="cs-section__label">01 — Problem</span>
+        <h2 class="cs-section__title" id="problem-heading">Diagnosing the Issues</h2>
+        <div class="cs-section__body">
+          <p>
+            I started with a heuristic evaluation using Nielsen's 10 usability heuristics, a review of
+            Google Analytics data, and Hotjar heatmaps. The findings were stark.
+          </p>
+        </div>
+
+        <div class="cs-quote">
+          <p>"I visited the site to book pool cleaning but I couldn't figure out what services they offer or how much they cost. I gave up and called a competitor."</p>
+          <cite>— Customer interview, identified via Typeform survey</cite>
+        </div>
+
+        <div class="cs-grid-2" style="margin-top:28px;">
+          <div class="cs-card glass-card">
+            <h4>Analytics Findings</h4>
+            <p>74% bounce rate · 92% of users never reached the contact form · Average session: 38 seconds · 0 conversions from mobile.</p>
+          </div>
+          <div class="cs-card glass-card">
+            <h4>Heuristic Violations</h4>
+            <p>No clear CTA above fold · Service descriptions buried 4 scrolls deep · Contact form asked for 12 fields · Zero trust signals (reviews, certifications).</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Research -->
+      <section class="cs-section reveal-up" aria-labelledby="research-heading">
+        <span class="cs-section__label">02 — Research</span>
+        <h2 class="cs-section__title" id="research-heading">Who Books a Pool Service?</h2>
+        <div class="cs-section__body">
+          <p>
+            Surveyed <strong>31 existing customers</strong> to understand how they found ClearPool, what
+            almost stopped them from booking, and what they valued most. Conducted <strong>5 interviews</strong>
+            with homeowners in the target demographic (28–55, homeowners with pools).
+          </p>
+          <p>
+            Key insight: <strong>trust is the primary conversion driver</strong> in home services.
+            Users want to see certifications, reviews, before/after photos, and transparent pricing
+            before they'll fill out any form.
+          </p>
+        </div>
+        <div class="cs-grid-2" style="margin-top:28px;">
+          <div class="cs-card glass-card cs-accent-bg">
+            <h4>What Users Need (ranked)</h4>
+            <p>1. Transparent pricing or ranges · 2. Verified customer reviews · 3. Before/after gallery · 4. Simple booking (name, phone, service) · 5. Fast response guarantee</p>
+          </div>
+          <div class="cs-card glass-card">
+            <h4>Conversion Barriers (ranked)</h4>
+            <p>1. No prices visible · 2. Unclear service differentiation · 3. No social proof · 4. Complex form · 5. No response time expectation set</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Process -->
+      <section class="cs-section reveal-up" aria-labelledby="process-heading">
+        <span class="cs-section__label">03 — Process</span>
+        <h2 class="cs-section__title" id="process-heading">Redesigning the Experience</h2>
+        <div class="cs-section__body">
+          <p>
+            Using the research insights, I restructured the information architecture around the user's
+            decision journey: <strong>Does this company do what I need? → Can I trust them? → How do I book?</strong>
+          </p>
+        </div>
+
+        <div class="cs-process-steps">
+          <div class="cs-step glass-card">
+            <span class="cs-step__number">STEP 01</span>
+            <h4>IA Restructure</h4>
+            <p>Redesigned page hierarchy. Services, pricing, and reviews moved above the fold.</p>
+          </div>
+          <div class="cs-step glass-card">
+            <span class="cs-step__number">STEP 02</span>
+            <h4>Trust Architecture</h4>
+            <p>Added certifications, review counts, before/after gallery, and response-time guarantee.</p>
+          </div>
+          <div class="cs-step glass-card">
+            <span class="cs-step__number">STEP 03</span>
+            <h4>Form Simplification</h4>
+            <p>Reduced quote form from 12 fields to 4. Name, phone, service type, preferred date.</p>
+          </div>
+          <div class="cs-step glass-card">
+            <span class="cs-step__number">STEP 04</span>
+            <h4>Mobile-First Design</h4>
+            <p>Rebuilt layouts mobile-first. Click-to-call CTA pinned at bottom of mobile viewport.</p>
+          </div>
+          <div class="cs-step glass-card">
+            <span class="cs-step__number">STEP 05</span>
+            <h4>A/B Testing Plan</h4>
+            <p>Recommended 3 tests: CTA copy, hero image, and form position. Documented for post-launch.</p>
+          </div>
+          <div class="cs-step glass-card">
+            <span class="cs-step__number">STEP 06</span>
+            <h4>Dev Handoff</h4>
+            <p>Annotated Figma file, CSS tokens, and responsive spec documentation.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Solution -->
+      <section class="cs-section reveal-up" aria-labelledby="solution-heading">
+        <span class="cs-section__label">04 — Solution</span>
+        <h2 class="cs-section__title" id="solution-heading">The Redesign</h2>
+        <div class="cs-section__body">
+          <p>
+            The new site opens with a clear value proposition, pricing tiers, and a persistent "Get a Free Quote"
+            CTA. Every section earns trust before asking for action.
+          </p>
+        </div>
+
+        <div class="cs-grid-2" style="margin-top:28px;">
+          <div class="cs-card glass-card cs-accent-bg">
+            <h4>🏆 Trust-First Hero</h4>
+            <p>Headline + subtext that answers "what do you do?" in 5 seconds. Licensed &amp; insured badges, star rating, and review count visible immediately.</p>
+          </div>
+          <div class="cs-card glass-card cs-accent-bg">
+            <h4>💧 Service Cards</h4>
+            <p>Clear 3-card layout: Weekly Maintenance · One-Time Cleaning · Chemical Balancing. Each with price range, what's included, and a direct CTA.</p>
+          </div>
+          <div class="cs-card glass-card">
+            <h4>📸 Before/After Gallery</h4>
+            <p>Swipeable gallery of real client transformations. Nothing builds trust in pool cleaning like visible proof of before/after results.</p>
+          </div>
+          <div class="cs-card glass-card">
+            <h4>⚡ 4-Field Quote Form</h4>
+            <p>Streamlined from 12 to 4 fields. Prominent "We respond within 2 hours" promise. Reduced cognitive load eliminated the #1 abandonment reason.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Results -->
+      <section class="cs-section reveal-up" aria-labelledby="results-heading">
+        <span class="cs-section__label">05 — Results</span>
+        <h2 class="cs-section__title" id="results-heading">Business Impact</h2>
+        <div class="cs-section__body">
+          <p>
+            Results measured at 60 days post-launch vs. 60-day pre-launch baseline.
+            The redesign delivered measurable business outcomes, not just aesthetics.
+          </p>
+        </div>
+        <div class="cs-results">
+          <div class="cs-result glass-card">
+            <span class="cs-result__value">65%</span>
+            <span class="cs-result__label">Drop in bounce rate (74% → 26%)</span>
+          </div>
+          <div class="cs-result glass-card">
+            <span class="cs-result__value">3×</span>
+            <span class="cs-result__label">Quote requests per month</span>
+          </div>
+          <div class="cs-result glass-card">
+            <span class="cs-result__value">2 min</span>
+            <span class="cs-result__label">Avg. booking flow completion</span>
+          </div>
+          <div class="cs-result glass-card">
+            <span class="cs-result__value">+47%</span>
+            <span class="cs-result__label">Mobile session duration</span>
+          </div>
+        </div>
+
+        <div class="cs-quote" style="margin-top:40px;">
+          <p>"In the first month after launch, we got more quote requests than in the previous six months combined. The ROI was immediate."</p>
+          <cite>— ClearPool owner, 60-day post-launch review</cite>
+        </div>
+      </section>
+
+      <!-- Reflection -->
+      <section class="cs-section reveal-up" aria-labelledby="reflection-heading">
+        <span class="cs-section__label">06 — Reflection</span>
+        <h2 class="cs-section__title" id="reflection-heading">Key Takeaways</h2>
+        <div class="cs-section__body">
+          <p>
+            This project was a masterclass in the relationship between <strong>trust and conversion</strong>.
+            Every design decision that increased trust — reviews, pricing transparency, certifications —
+            directly moved the conversion needle. Visual redesign alone would not have achieved this.
+          </p>
+          <p>
+            The most impactful change was the simplest: reducing the form from 12 fields to 4. This single
+            change, informed by user research, drove the majority of the conversion lift.
+          </p>
+          <p>
+            <strong>What I'd do differently:</strong> Set up proper analytics events from day one to measure
+            individual section performance, and deliver A/B test assets alongside the initial design handoff.
+          </p>
+        </div>
+      </section>
+
+      <!-- Navigation -->
+      <div style="display:flex; justify-content:space-between; align-items:center; padding-top:40px; border-top: 1px solid var(--glass-border);">
+        <a href="sneaker-app.html" class="btn btn--outline">← StepForward</a>
+        <a href="wellness-app.html" class="btn btn--primary">Next: Mindflow →</a>
+      </div>
+
+    </div>
+  </main>
+
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer__content">
+        <div class="footer__left">
+          <span class="footer__logo">EV</span>
+          <p>Eduardo Ventura &middot; UX/UI Designer + Frontend Developer</p>
+        </div>
+        <div class="footer__right">
+          <span>Crafted with intention &middot; 2025</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../js/main.js"></script>
+</body>
+</html>

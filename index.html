@@ -1,0 +1,648 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Eduardo Ventura — UX/UI Designer & Frontend Developer crafting meaningful digital experiences through UX strategy and visual intelligence." />
+  <meta name="author" content="Eduardo Ventura" />
+  <meta property="og:title"       content="Eduardo Ventura | UX/UI Designer + Frontend Developer" />
+  <meta property="og:description" content="Designing meaningful digital experiences through UX strategy and visual intelligence." />
+  <meta property="og:type"        content="website" />
+  <title>Eduardo Ventura | UX/UI Designer + Frontend Developer</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/animations.css" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- Custom Cursor -->
+  <div class="cursor"          id="cursor"          aria-hidden="true"></div>
+  <div class="cursor-follower" id="cursor-follower" aria-hidden="true"></div>
+
+  <!-- ============================================================
+       NAVIGATION
+       ============================================================ -->
+       
+  <nav class="nav" id="nav" role="navigation" aria-label="Main navigation">
+    <div class="nav__container">
+
+      <a href="#hero" class="nav__logo" aria-label="Eduardo Ventura – home">
+        <span class="nav__logo-dot" aria-hidden="true"></span>
+        <span>EV</span>
+      </a>
+
+      <ul class="nav__links" id="nav-links" role="list">
+        <li><a href="#about"    class="nav__link">About</a></li>
+        <li><a href="#skills"   class="nav__link">Skills</a></li>
+        <li><a href="#work"     class="nav__link">Work</a></li>
+        <li><a href="#projects" class="nav__link">Projects</a></li>
+        <li><a href="#tools"    class="nav__link">Tools</a></li>
+        <li><a href="#contact"  class="nav__link">Contact</a></li>
+      </ul>
+
+      <a href="#contact" class="btn btn--outline nav__cta">Let's Talk</a>
+
+      <button class="nav__hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+    </div>
+  </nav>
+
+  <!-- ============================================================
+       HERO
+       ============================================================ -->
+  <section class="hero" id="hero" aria-label="Hero">
+    <canvas id="hero-canvas" aria-hidden="true"></canvas>
+
+    <div class="hero__bg-orbs" aria-hidden="true">
+      <div class="orb orb--1"></div>
+      <div class="orb orb--2"></div>
+      <div class="orb orb--3"></div>
+    </div>
+
+    <div class="hero__content">
+      <p class="hero__label">UX/UI Designer &middot; Frontend Developer</p>
+
+      <h1 class="hero__title">
+        Designing <span class="gradient-text">meaningful</span><br />
+        digital experiences<br />
+        through <span class="gradient-text">UX strategy</span><br />
+        and visual intelligence.
+      </h1>
+
+      <p class="hero__subtitle">
+        Eduardo Ventura &mdash; bridging human-centered design<br />
+        with technical execution and AI-augmented workflows.
+      </p>
+
+      <div class="hero__actions">
+        <a href="#work"    class="btn btn--primary">View My Work</a>
+        <a href="#contact" class="btn btn--ghost">Let's Connect</a>
+      </div>
+    </div>
+
+    <div class="hero__scroll-hint" aria-hidden="true">
+      <div class="scroll-indicator">
+        <span>Scroll</span>
+        <div class="scroll-line"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       ABOUT
+       ============================================================ -->
+  <section class="about section" id="about">
+    <div class="container">
+
+      <div class="section__header reveal-up">
+        <span class="section__tag">01 &middot; About</span>
+        <h2 class="section__title">From Visual Storytelling<br />to Experience Architecture</h2>
+      </div>
+
+      <div class="about__grid">
+
+        <div class="about__content reveal-left">
+          <p class="about__intro">
+            My journey began in <strong>graphic design</strong> &mdash; crafting brand identities,
+            advertising campaigns, and visual communication that resonated. But I kept asking
+            the same question: <em>why do some digital products feel effortless while others frustrate?</em>
+          </p>
+          <p class="about__text">
+            That curiosity led me deep into UX research, interaction design, and software development.
+            Today I operate at the intersection of <strong>human-centered design thinking</strong> and
+            <strong>technical implementation</strong>, leveraging AI-assisted workflows to move faster
+            and design smarter.
+          </p>
+          <p class="about__text">
+            I am currently seeking remote opportunities with international teams, startups, and
+            forward-thinking companies where design is treated as strategy &mdash; not decoration.
+          </p>
+          <div class="about__tags">
+            <span class="tag">Human-Centered</span>
+            <span class="tag">Systems Thinker</span>
+            <span class="tag">AI-Augmented</span>
+            <span class="tag">Detail-Oriented</span>
+            <span class="tag">Remote-Ready</span>
+          </div>
+        </div>
+
+        <div class="about__visual reveal-right">
+          <div class="about__card glass-card">
+            <div class="about__avatar">
+              <div class="avatar-placeholder" aria-label="Eduardo Ventura initials">EV</div>
+            </div>
+            <div class="about__journey" role="list" aria-label="Career journey">
+              <div class="journey__item" role="listitem">
+                <div class="journey__icon" aria-hidden="true">🎨</div>
+                <div>
+                  <strong>Graphic Design</strong>
+                  <span>Branding · Advertising · Visual Communication</span>
+                </div>
+              </div>
+              <div class="journey__arrow" aria-hidden="true">↓</div>
+              <div class="journey__item" role="listitem">
+                <div class="journey__icon" aria-hidden="true">🔬</div>
+                <div>
+                  <strong>UX Research &amp; Design</strong>
+                  <span>User Interviews · Prototyping · Testing</span>
+                </div>
+              </div>
+              <div class="journey__arrow" aria-hidden="true">↓</div>
+              <div class="journey__item journey__item--active" role="listitem">
+                <div class="journey__icon" aria-hidden="true">⚡</div>
+                <div>
+                  <strong>Product Designer + Dev</strong>
+                  <span>Full-spectrum: Design → Code → Ship</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       SKILLS
+       ============================================================ -->
+  <section class="skills section" id="skills">
+    <div class="container">
+
+      <div class="section__header reveal-up">
+        <span class="section__tag">02 &middot; Skills</span>
+        <h2 class="section__title">The Full Toolkit</h2>
+        <p class="section__desc">From research to release &mdash; every layer of the product.</p>
+      </div>
+
+      <div class="skills__grid">
+
+        <!-- UX Design -->
+        <div class="skills__category glass-card reveal-up">
+          <div class="skills__category-header">
+            <span class="skills__category-icon" aria-hidden="true">🎯</span>
+            <h3>UX Design</h3>
+          </div>
+          <div class="skills__list">
+            <div class="skill-item" data-level="90"><span class="skill-name">UX Research</span><div class="skill-bar"><div class="skill-fill"></div></div></div>
+            <div class="skill-item" data-level="88"><span class="skill-name">Wireframing</span><div class="skill-bar"><div class="skill-fill"></div></div></div>
+            <div class="skill-item" data-level="95"><span class="skill-name">Prototyping (Figma)</span><div class="skill-bar"><div class="skill-fill"></div></div></div>
+            <div class="skill-item" data-level="85"><span class="skill-name">User Journey Mapping</span><div class="skill-bar"><div class="skill-fill"></div></div></div>
+            <div class="skill-item" data-level="88"><span class="skill-name">Design Systems</span><div class="skill-bar"><div class="skill-fill"></div></div></div>
+            <div class="skill-item" data-level="80"><span class="skill-name">Accessibility (WCAG)</span><div class="skill-bar"><div class="skill-fill"></div></div></div>
+            <div class="skill-item" data-level="85"><span class="skill-name">Information Architecture</span><div class="skill-bar"><div class="skill-fill"></div></div></div>
+            <div class="skill-item" data-level="82"><span class="skill-name">Usability Testing</span><div class="skill-bar"><div class="skill-fill"></div></div></div>
+            <div class="skill-item" data-level="78"><span class="skill-name">Heuristic Evaluation</span><div class="skill-bar"><div class="skill-fill"></div></div></div>
+          </div>
+        </div>
+
+        <!-- Frontend Dev -->
+        <div class="skills__category glass-card reveal-up" style="--delay: 0.1s">
+          <div class="skills__category-header">
+            <span class="skills__category-icon" aria-hidden="true">💻</span>
+            <h3>Frontend Dev</h3>
+          </div>
+          <div class="skills__list">
+            <div class="skill-item" data-level="88"><span class="skill-name">HTML / CSS</span><div class="skill-bar"><div class="skill-fill"></div></div></div>
+            <div class="skill-item" data-level="72"><span class="skill-name">JavaScript</span><div class="skill-bar"><div class="skill-fill"></div></div></div>
+            <div class="skill-item" data-level="55"><span class="skill-name">React (Basics)</span><div class="skill-bar"><div class="skill-fill"></div></div></div>
+            <div class="skill-item" data-level="75"><span class="skill-name">Responsive Design</span><div class="skill-bar"><div class="skill-fill"></div></div></div>
+            <div class="skill-item" data-level="70"><span class="skill-name">Git / GitHub</span><div class="skill-bar"><div class="skill-fill"></div></div></div>
+          </div>
+        </div>
+
+        <!-- AI & Workflows -->
+        <div class="skills__category glass-card reveal-up" style="--delay: 0.2s">
+          <div class="skills__category-header">
+            <span class="skills__category-icon" aria-hidden="true">🤖</span>
+            <h3>AI &amp; Workflows</h3>
+          </div>
+          <div class="skills__list">
+            <div class="skill-item" data-level="87"><span class="skill-name">AI-Assisted Design</span><div class="skill-bar"><div class="skill-fill"></div></div></div>
+            <div class="skill-item" data-level="80"><span class="skill-name">Prompt Engineering</span><div class="skill-bar"><div class="skill-fill"></div></div></div>
+            <div class="skill-item" data-level="82"><span class="skill-name">Claude Code</span><div class="skill-bar"><div class="skill-fill"></div></div></div>
+            <div class="skill-item" data-level="87"><span class="skill-name">Interaction Design</span><div class="skill-bar"><div class="skill-fill"></div></div></div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       CASE STUDIES
+       ============================================================ -->
+  <section class="work section" id="work">
+    <div class="container">
+
+      <div class="section__header reveal-up">
+        <span class="section__tag">03 &middot; Case Studies</span>
+        <h2 class="section__title">Featured Work</h2>
+        <p class="section__desc">End-to-end design process — from research to solution.</p>
+      </div>
+
+      <div class="work__grid">
+
+        <!-- Case Study 01 — StepForward -->
+        <article class="case-card glass-card reveal-up" aria-label="Case study: StepForward">
+          <div class="case-card__visual">
+            <div class="case-card__mockup case-card__mockup--green" aria-hidden="true">
+              <div class="mockup-screen">
+                <div class="mockup-content">
+                  <div class="mockup-bar"></div>
+                  <div class="mockup-grid">
+                    <div class="mockup-item"></div>
+                    <div class="mockup-item"></div>
+                    <div class="mockup-item"></div>
+                    <div class="mockup-item"></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <span class="case-card__number" aria-hidden="true">01</span>
+          </div>
+          <div class="case-card__content">
+            <div class="case-card__tags">
+              <span class="tag tag--sm">Mobile App</span>
+              <span class="tag tag--sm">E-Commerce</span>
+              <span class="tag tag--sm">UX Research</span>
+            </div>
+            <h3 class="case-card__title">StepForward</h3>
+            <p class="case-card__desc">
+              A sustainable sneaker e-commerce app for eco-conscious Gen Z shoppers — featuring
+              AR try-on, sustainability scores, and seamless social sharing.
+            </p>
+            <div class="case-card__metrics" aria-label="Key results">
+              <div class="metric">
+                <span class="metric__value">40%</span>
+                <span class="metric__label">Faster checkout</span>
+              </div>
+              <div class="metric">
+                <span class="metric__value">4.8/5</span>
+                <span class="metric__label">Usability score</span>
+              </div>
+              <div class="metric">
+                <span class="metric__value">3&times;</span>
+                <span class="metric__label">Engagement lift</span>
+              </div>
+            </div>
+            <a href="case-studies/sneaker-app.html" class="case-card__link">
+              View Case Study
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+          </div>
+        </article>
+
+        <!-- Case Study 02 — ClearPool -->
+        <article class="case-card glass-card reveal-up" style="--delay: 0.1s" aria-label="Case study: ClearPool">
+          <div class="case-card__visual">
+            <div class="case-card__mockup case-card__mockup--blue" aria-hidden="true">
+              <div class="mockup-screen">
+                <div class="mockup-content">
+                  <div class="mockup-bar"></div>
+                  <div class="mockup-lines">
+                    <div class="mockup-line"></div>
+                    <div class="mockup-line mockup-line--short"></div>
+                    <div class="mockup-line"></div>
+                    <div class="mockup-line mockup-line--medium"></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <span class="case-card__number" aria-hidden="true">02</span>
+          </div>
+          <div class="case-card__content">
+            <div class="case-card__tags">
+              <span class="tag tag--sm">Web Design</span>
+              <span class="tag tag--sm">UX Redesign</span>
+              <span class="tag tag--sm">Conversion</span>
+            </div>
+            <h3 class="case-card__title">ClearPool</h3>
+            <p class="case-card__desc">
+              Full UX redesign of a pool service company website — transforming a high-bounce,
+              outdated site into a conversion-focused booking experience.
+            </p>
+            <div class="case-card__metrics" aria-label="Key results">
+              <div class="metric">
+                <span class="metric__value">65%</span>
+                <span class="metric__label">Bounce reduction</span>
+              </div>
+              <div class="metric">
+                <span class="metric__value">3&times;</span>
+                <span class="metric__label">Quote requests</span>
+              </div>
+              <div class="metric">
+                <span class="metric__value">2 min</span>
+                <span class="metric__label">Booking flow</span>
+              </div>
+            </div>
+            <a href="case-studies/pool-service.html" class="case-card__link">
+              View Case Study
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+          </div>
+        </article>
+
+        <!-- Case Study 03 — Mindflow -->
+        <article class="case-card glass-card reveal-up" style="--delay: 0.2s" aria-label="Case study: Mindflow">
+          <div class="case-card__visual">
+            <div class="case-card__mockup case-card__mockup--purple" aria-hidden="true">
+              <div class="mockup-screen">
+                <div class="mockup-content">
+                  <div class="mockup-circle"></div>
+                  <div class="mockup-lines">
+                    <div class="mockup-line"></div>
+                    <div class="mockup-line mockup-line--short"></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <span class="case-card__number" aria-hidden="true">03</span>
+          </div>
+          <div class="case-card__content">
+            <div class="case-card__tags">
+              <span class="tag tag--sm">Mobile App</span>
+              <span class="tag tag--sm">Wellness</span>
+              <span class="tag tag--sm">Concept</span>
+            </div>
+            <h3 class="case-card__title">Mindflow</h3>
+            <p class="case-card__desc">
+              A mental wellness app concept prioritizing calm, accessible design with
+              AI-guided journaling, mood tracking, and breathing exercises.
+            </p>
+            <div class="case-card__metrics" aria-label="Key results">
+              <div class="metric">
+                <span class="metric__value">15</span>
+                <span class="metric__label">Users tested</span>
+              </div>
+              <div class="metric">
+                <span class="metric__value">8 min</span>
+                <span class="metric__label">Daily engagement</span>
+              </div>
+              <div class="metric">
+                <span class="metric__value">WCAG AA</span>
+                <span class="metric__label">Compliant</span>
+              </div>
+            </div>
+            <a href="case-studies/wellness-app.html" class="case-card__link">
+              View Case Study
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       PROJECTS
+       ============================================================ -->
+  <section class="projects section" id="projects">
+    <div class="container">
+
+      <div class="section__header reveal-up">
+        <span class="section__tag">04 &middot; Projects</span>
+        <h2 class="section__title">Built in Code</h2>
+        <p class="section__desc">Frontend projects demonstrating technical skills alongside design execution.</p>
+      </div>
+
+      <div class="projects__grid">
+
+        <div class="project-card glass-card reveal-up">
+          <div class="project-card__header">
+            <div class="project-card__icon" aria-hidden="true">🌿</div>
+            <div class="project-card__links">
+              <a href="#" class="icon-link" aria-label="GitHub repository" target="_blank" rel="noopener noreferrer">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+              </a>
+              <a href="#" class="icon-link" aria-label="Live demo" target="_blank" rel="noopener noreferrer">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6M15 3h6v6M10 14L21 3"/></svg>
+              </a>
+            </div>
+          </div>
+          <h3 class="project-card__title">EcoShop UI Kit</h3>
+          <p class="project-card__desc">A React component library for sustainable e-commerce platforms. Supports dark/light mode, fully accessible, Figma-to-code workflow.</p>
+          <div class="project-card__stack">
+            <span class="tech-tag">React</span>
+            <span class="tech-tag">CSS Modules</span>
+            <span class="tech-tag">Figma</span>
+          </div>
+        </div>
+
+        <div class="project-card glass-card reveal-up" style="--delay: 0.1s">
+          <div class="project-card__header">
+            <div class="project-card__icon" aria-hidden="true">🏊</div>
+            <div class="project-card__links">
+              <a href="#" class="icon-link" aria-label="GitHub repository" target="_blank" rel="noopener noreferrer">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+              </a>
+              <a href="#" class="icon-link" aria-label="Live demo" target="_blank" rel="noopener noreferrer">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6M15 3h6v6M10 14L21 3"/></svg>
+              </a>
+            </div>
+          </div>
+          <h3 class="project-card__title">ClearPool Website</h3>
+          <p class="project-card__desc">Implementation of the redesigned pool service website in HTML, CSS, and vanilla JS. Includes booking form with validation and real-time feedback.</p>
+          <div class="project-card__stack">
+            <span class="tech-tag">HTML</span>
+            <span class="tech-tag">CSS</span>
+            <span class="tech-tag">JavaScript</span>
+          </div>
+        </div>
+
+        <div class="project-card glass-card reveal-up" style="--delay: 0.2s">
+          <div class="project-card__header">
+            <div class="project-card__icon" aria-hidden="true">🧠</div>
+            <div class="project-card__links">
+              <a href="#" class="icon-link" aria-label="GitHub repository" target="_blank" rel="noopener noreferrer">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+              </a>
+              <a href="#" class="icon-link" aria-label="Live demo" target="_blank" rel="noopener noreferrer">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6M15 3h6v6M10 14L21 3"/></svg>
+              </a>
+            </div>
+          </div>
+          <h3 class="project-card__title">Mindflow Prototype</h3>
+          <p class="project-card__desc">High-fidelity Figma prototype converted to a working HTML/CSS demo. Showcases the mental wellness concept with micro-animations.</p>
+          <div class="project-card__stack">
+            <span class="tech-tag">HTML/CSS</span>
+            <span class="tech-tag">GSAP</span>
+            <span class="tech-tag">Figma Export</span>
+          </div>
+        </div>
+
+        <div class="project-card glass-card reveal-up" style="--delay: 0.3s">
+          <div class="project-card__header">
+            <div class="project-card__icon" aria-hidden="true">🎨</div>
+            <div class="project-card__links">
+              <a href="#" class="icon-link" aria-label="GitHub repository" target="_blank" rel="noopener noreferrer">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+              </a>
+              <a href="#" class="icon-link" aria-label="Live demo" target="_blank" rel="noopener noreferrer">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6M15 3h6v6M10 14L21 3"/></svg>
+              </a>
+            </div>
+          </div>
+          <h3 class="project-card__title">Design Tokens CLI</h3>
+          <p class="project-card__desc">A Node.js CLI tool that converts Figma design tokens into CSS custom properties and Tailwind config automatically.</p>
+          <div class="project-card__stack">
+            <span class="tech-tag">Node.js</span>
+            <span class="tech-tag">Figma API</span>
+            <span class="tech-tag">CLI</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       TOOLS
+       ============================================================ -->
+  <section class="tools section" id="tools">
+    <div class="container">
+
+      <div class="section__header reveal-up">
+        <span class="section__tag">05 &middot; Tools</span>
+        <h2 class="section__title">My Arsenal</h2>
+        <p class="section__desc">The tools powering every pixel and every commit.</p>
+      </div>
+
+      <div class="tools__grid reveal-up">
+        <div class="tool-card glass-card">
+          <div class="tool-card__icon" aria-hidden="true">🎨</div>
+          <span class="tool-card__name">Figma</span>
+          <span class="tool-card__role">Primary Design Tool</span>
+        </div>
+        <div class="tool-card glass-card">
+          <div class="tool-card__icon" aria-hidden="true">🖼️</div>
+          <span class="tool-card__name">Photoshop</span>
+          <span class="tool-card__role">Image Editing</span>
+        </div>
+        <div class="tool-card glass-card">
+          <div class="tool-card__icon" aria-hidden="true">✏️</div>
+          <span class="tool-card__name">Illustrator</span>
+          <span class="tool-card__role">Vector Graphics</span>
+        </div>
+        <div class="tool-card glass-card">
+          <div class="tool-card__icon" aria-hidden="true">💻</div>
+          <span class="tool-card__name">VS Code</span>
+          <span class="tool-card__role">Code Editor</span>
+        </div>
+        <div class="tool-card glass-card">
+          <div class="tool-card__icon" aria-hidden="true">🐙</div>
+          <span class="tool-card__name">GitHub</span>
+          <span class="tool-card__role">Version Control</span>
+        </div>
+        <div class="tool-card glass-card">
+          <div class="tool-card__icon" aria-hidden="true">⚡</div>
+          <span class="tool-card__name">Claude Code</span>
+          <span class="tool-card__role">AI Dev Assistant</span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ============================================================
+       CONTACT
+       ============================================================ -->
+  <section class="contact section" id="contact">
+    <div class="container">
+
+      <div class="section__header reveal-up">
+        <span class="section__tag">06 &middot; Contact</span>
+        <h2 class="section__title">Let's Build Something</h2>
+        <p class="section__desc">Open to remote roles, freelance projects, and interesting collaborations.</p>
+      </div>
+
+      <div class="contact__grid">
+
+        <div class="contact__info reveal-left">
+          <div class="contact__availability" aria-label="Availability status">
+            <div class="availability-dot" aria-hidden="true"></div>
+            <span>Available for opportunities</span>
+          </div>
+          <p class="contact__text">
+            Whether you're building a product from scratch, redesigning an existing experience,
+            or looking for a designer who can also ship code &mdash; I'd love to hear from you.
+          </p>
+          <nav class="contact__socials" aria-label="Social links">
+            <a href="https://www.linkedin.com/in/eduardo-ventura" target="_blank" rel="noopener noreferrer" class="social-link glass-card">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg>
+              LinkedIn
+            </a>
+            <a href="https://www.behance.net/eduardoventura8" target="_blank" rel="noopener noreferrer" class="social-link glass-card">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M22 7h-7V5h7v2zm1.726 10c-.442 1.297-2.029 3-5.101 3-3.074 0-5.564-1.729-5.564-5.675 0-3.91 2.325-5.92 5.466-5.92 3.082 0 4.964 1.782 5.375 4.426.078.506.109 1.188.095 2.14H15.97c.13 3.211 3.483 3.312 4.588 2.029H23.726zm-7.726-3h3.963c-.034-1.734-1.236-2.116-1.96-2.116-1.335 0-1.842.849-2.003 2.116zm-10-5.499h-6V17h6.001c.891 0 3.474-.202 3.474-2.703 0-1.631-1.161-2.2-1.984-2.363.314-.17 1.619-.76 1.619-2.225 0-2.43-2.353-2.208-3.11-2.208zm-.457 3.496H3.969V9.75h1.572c.37 0 1.383.083 1.383 1.126 0 .839-.613 1.121-1.381 1.121zm.28 3.251H3.969v-2.255h1.693c.964 0 1.62.37 1.62 1.099 0 .783-.57 1.156-1.459 1.156z"/></svg>
+              Behance
+            </a>
+            <a href="https://https://github.com/wadoV" target="_blank" rel="noopener noreferrer" class="social-link glass-card">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+              GitHub
+            </a>
+            <a href="mailto:eduardo@ventura.design" class="social-link glass-card">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+              eduardo@ventura.design
+            </a>
+          </nav>
+        </div>
+
+        <div class="contact__form reveal-right">
+          <form class="form glass-card" id="contact-form" novalidate aria-label="Contact form">
+            <div class="form__group">
+              <label class="form__label" for="name">Name</label>
+              <input class="form__input" type="text" id="name" name="name" placeholder="Your name" required autocomplete="name" />
+            </div>
+            <div class="form__group">
+              <label class="form__label" for="email">Email</label>
+              <input class="form__input" type="email" id="email" name="email" placeholder="your@email.com" required autocomplete="email" />
+            </div>
+            <div class="form__group">
+              <label class="form__label" for="subject">Subject</label>
+              <input class="form__input" type="text" id="subject" name="subject" placeholder="What's this about?" />
+            </div>
+            <div class="form__group">
+              <label class="form__label" for="message">Message</label>
+              <textarea class="form__input form__textarea" id="message" name="message" placeholder="Tell me about your project..." rows="5" required></textarea>
+            </div>
+            <button type="submit" class="btn btn--primary btn--full">
+              Send Message
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h12M10 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+          </form>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       FOOTER
+       ============================================================ -->
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer__content">
+        <div class="footer__left">
+          <span class="footer__logo">EV</span>
+          <p>Eduardo Ventura &middot; UX/UI Designer + Frontend Developer</p>
+        </div>
+        <div class="footer__right">
+          <span>Crafted with intention &middot; 2025</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

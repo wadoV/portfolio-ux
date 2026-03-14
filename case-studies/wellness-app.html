@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Mindflow — UX Case Study by Eduardo Ventura. Mental wellness app concept design." />
+  <title>Mindflow — Case Study | Eduardo Ventura</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/animations.css" />
+  <link rel="stylesheet" href="../css/style.css" />
+  <style>
+    .cs-accent { color: #a855f7; }
+    .cs-accent-bg { background: rgba(168,85,247,0.08); border-color: rgba(168,85,247,0.2); }
+    .cs-hero { background: linear-gradient(135deg, rgba(168,85,247,0.06) 0%, rgba(236,72,153,0.04) 100%); }
+    .cs-result { border-color: rgba(168,85,247,0.2); background: rgba(168,85,247,0.04); }
+    .cs-result__value { color: #a855f7; }
+    .cs-quote { border-left-color: #a855f7; background: rgba(168,85,247,0.06); }
+  </style>
+</head>
+<body>
+
+  <div class="cursor" id="cursor" aria-hidden="true"></div>
+  <div class="cursor-follower" id="cursor-follower" aria-hidden="true"></div>
+
+  <nav class="nav scrolled" id="nav" role="navigation" aria-label="Main navigation">
+    <div class="nav__container">
+      <a href="../index.html" class="nav__logo" aria-label="Back to portfolio">
+        <span class="nav__logo-dot" aria-hidden="true"></span>
+        <span>EV</span>
+      </a>
+      <div style="display:flex; align-items:center; gap:16px;">
+        <a href="../index.html#work" class="btn btn--outline" style="font-size:0.82rem; padding:8px 18px;">← All Work</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section class="cs-hero section" style="padding-top: calc(var(--nav-h) + 40px);">
+    <div class="hero__bg-orbs" aria-hidden="true">
+      <div class="orb orb--1" style="background:#a855f7;"></div>
+      <div class="orb orb--2" style="background:#ec4899;"></div>
+    </div>
+    <div class="container">
+      <a href="../index.html#work" class="cs-back">
+        <svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M11 7H3M6 3L2 7l4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        Back to work
+      </a>
+      <div class="cs-hero__meta">
+        <span class="tag">Mobile App</span>
+        <span class="tag">Mental Wellness</span>
+        <span class="tag">Concept Project</span>
+        <span class="tag">Accessibility</span>
+      </div>
+      <h1 class="cs-hero__title">Mindflow</h1>
+      <p class="cs-hero__desc">
+        A mental wellness app concept that rejects clinical coldness in favor of warmth,
+        calm, and genuine human-centered design. AI-guided journaling, mood tracking, and
+        breathing exercises — all WCAG AA accessible.
+      </p>
+      <div class="cs-hero__stats" role="list" aria-label="Project outcomes">
+        <div role="listitem">
+          <span class="cs-stat__value cs-accent">15</span>
+          <span class="cs-stat__label">Users tested</span>
+        </div>
+        <div role="listitem">
+          <span class="cs-stat__value cs-accent">8 min</span>
+          <span class="cs-stat__label">Avg. daily engagement</span>
+        </div>
+        <div role="listitem">
+          <span class="cs-stat__value cs-accent">WCAG AA</span>
+          <span class="cs-stat__label">Accessibility standard</span>
+        </div>
+        <div role="listitem">
+          <span class="cs-stat__value cs-accent">10 wks</span>
+          <span class="cs-stat__label">Concept duration</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Content -->
+  <main class="cs-content" id="main-content">
+    <div class="container" style="max-width: 860px;">
+
+      <!-- Overview -->
+      <section class="cs-section reveal-up" aria-labelledby="overview-heading">
+        <span class="cs-section__label">Overview</span>
+        <h2 class="cs-section__title" id="overview-heading">The Opportunity</h2>
+        <div class="cs-section__body">
+          <p>
+            Mental wellness apps are booming — but most suffer from two fatal design flaws: they feel
+            clinical and cold (like a medical form), or they feel manipulative and gamified (endless
+            streaks and notifications designed to create dependency, not wellbeing).
+          </p>
+          <p>
+            Mindflow is a concept project exploring what a genuinely <strong>human-centered, calm, and
+            accessible</strong> wellness app looks like — one that supports users' mental health without
+            triggering the anxiety it's trying to treat.
+          </p>
+        </div>
+        <div class="cs-grid-2" style="margin-top:32px;">
+          <div class="cs-card glass-card">
+            <h4>My Role</h4>
+            <p>Solo designer — research, concept development, design system, accessibility audit, high-fidelity prototype, and concept validation testing.</p>
+          </div>
+          <div class="cs-card glass-card">
+            <h4>Timeline &amp; Tools</h4>
+            <p>10 weeks · Figma, FigJam (design sprint), Maze (prototype testing), axe DevTools (accessibility)</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Problem -->
+      <section class="cs-section reveal-up" aria-labelledby="problem-heading">
+        <span class="cs-section__label">01 — Problem</span>
+        <h2 class="cs-section__title" id="problem-heading">What's Wrong with Wellness Apps</h2>
+        <div class="cs-section__body">
+          <p>
+            I conducted a competitive audit of 5 leading wellness apps (Calm, Headspace, Daylio, Woebot,
+            and Reflectly) and ran a <strong>3-day diary study</strong> with 8 participants. The recurring
+            theme: people start strong and abandon within 2 weeks.
+          </p>
+        </div>
+
+        <div class="cs-quote">
+          <p>"I downloaded Calm but every time I open it, there are 12 things trying to get my attention. It makes me more anxious, not less."</p>
+          <cite>— Diary study participant, Day 2 entry</cite>
+        </div>
+
+        <div class="cs-grid-2" style="margin-top:28px;">
+          <div class="cs-card glass-card">
+            <h4>Design Problems Found</h4>
+            <p>Overwhelming onboarding · Notification overload · Content discovery anxiety · No accessibility defaults · Cold, impersonal tone in most apps.</p>
+          </div>
+          <div class="cs-card glass-card">
+            <h4>Accessibility Gaps</h4>
+            <p>3 of 5 apps failed WCAG AA contrast in dark mode. None offered reduced motion by default. Screen reader support was inconsistent or broken.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Research -->
+      <section class="cs-section reveal-up" aria-labelledby="research-heading">
+        <span class="cs-section__label">02 — Research</span>
+        <h2 class="cs-section__title" id="research-heading">Empathy-Led Research</h2>
+        <div class="cs-section__body">
+          <p>
+            Beyond the diary study, I conducted <strong>7 in-depth interviews</strong> with people who had
+            tried and abandoned wellness apps. I used empathy mapping (not just persona cards) to understand
+            the emotional texture of the experience — what users think, feel, say, and do at each stage.
+          </p>
+          <p>
+            I also reviewed published research on <strong>dark patterns in wellness apps</strong>
+            (specifically around streak mechanics and guilt-inducing notifications) to ensure Mindflow
+            would explicitly avoid these patterns.
+          </p>
+        </div>
+        <div class="cs-grid-2" style="margin-top:28px;">
+          <div class="cs-card glass-card cs-accent-bg">
+            <h4>Core User Need</h4>
+            <p>A daily ritual that takes less than 10 minutes, feels like self-care not a chore, and doesn't require remembering what you did last Tuesday.</p>
+          </div>
+          <div class="cs-card glass-card">
+            <h4>Design Principles Derived</h4>
+            <p>1. Calm by default · 2. No streaks or shame · 3. AI as guide, not judge · 4. Always one tap away from exit · 5. Accessibility non-negotiable</p>
+          </div>
+        </div>
+
+        <div class="cs-quote" style="margin-top:32px;">
+          <p>"I just want something that helps me process my day. Five minutes. No pressure. No algorithm trying to keep me hooked."</p>
+          <cite>— Interview participant, quote that became the product's north star</cite>
+        </div>
+      </section>
+
+      <!-- Process -->
+      <section class="cs-section reveal-up" aria-labelledby="process-heading">
+        <span class="cs-section__label">03 — Process</span>
+        <h2 class="cs-section__title" id="process-heading">Design Sprint to System</h2>
+        <div class="cs-section__body">
+          <p>
+            I ran a solo design sprint (adapting the GV framework for solo work), generating 20 concept
+            sketches across 3 directions, before selecting a "Calm Ritual" direction for prototyping.
+          </p>
+        </div>
+
+        <div class="cs-process-steps">
+          <div class="cs-step glass-card">
+            <span class="cs-step__number">STEP 01</span>
+            <h4>Design Sprint</h4>
+            <p>3-direction concept exploration. Selected "Calm Ritual" — minimal, mood-first, habit-light.</p>
+          </div>
+          <div class="cs-step glass-card">
+            <span class="cs-step__number">STEP 02</span>
+            <h4>Mood-Based Architecture</h4>
+            <p>App entry starts with a mood check-in (1 tap) — this personalizes the session without lengthy onboarding.</p>
+          </div>
+          <div class="cs-step glass-card">
+            <span class="cs-step__number">STEP 03</span>
+            <h4>AI Journal Design</h4>
+            <p>AI-guided journaling prompts — contextual, never repetitive, never judgmental. Designed the conversational UI patterns.</p>
+          </div>
+          <div class="cs-step glass-card">
+            <span class="cs-step__number">STEP 04</span>
+            <h4>Design System</h4>
+            <p>Built a "Soft Dark" design system — muted purples, warm neutrals, generous whitespace, 4.5:1+ contrast ratios throughout.</p>
+          </div>
+          <div class="cs-step glass-card">
+            <span class="cs-step__number">STEP 05</span>
+            <h4>Accessibility Audit</h4>
+            <p>Ran axe and manual screen reader tests on every screen. Reduced motion variant built alongside standard prototype.</p>
+          </div>
+          <div class="cs-step glass-card">
+            <span class="cs-step__number">STEP 06</span>
+            <h4>Concept Validation</h4>
+            <p>15-person prototype test via Maze. Measured task completion, emotional response (SAM scale), and net promoter intent.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Solution -->
+      <section class="cs-section reveal-up" aria-labelledby="solution-heading">
+        <span class="cs-section__label">04 — Solution</span>
+        <h2 class="cs-section__title" id="solution-heading">Core Features</h2>
+        <div class="cs-section__body">
+          <p>
+            Mindflow centers on four features, each designed to deliver value in 2 minutes or less —
+            respecting the user's time and mental bandwidth.
+          </p>
+        </div>
+
+        <div class="cs-grid-2" style="margin-top:28px;">
+          <div class="cs-card glass-card cs-accent-bg">
+            <h4>🌙 Mood Check-In</h4>
+            <p>One-tap mood entry at app open. 6 mood states represented as soft gradients, not clinical scales. Personalizes the session instantly with no friction.</p>
+          </div>
+          <div class="cs-card glass-card cs-accent-bg">
+            <h4>✍️ AI-Guided Journal</h4>
+            <p>Context-aware prompts based on today's mood and past entries. Claude-powered, empathetic, open-ended. Never stores raw journal text without explicit user consent.</p>
+          </div>
+          <div class="cs-card glass-card">
+            <h4>🌬️ Breathing Exercises</h4>
+            <p>Haptic-synchronized breathing animations. Reduced motion variant uses text + audio only. 4-7-8 and box breathing built-in, customizable duration.</p>
+          </div>
+          <div class="cs-card glass-card">
+            <h4>📊 Gentle Insights</h4>
+            <p>Weekly mood patterns shown as soft, non-judgmental visualizations. No streaks, no "you missed 3 days" messaging. Only positive framing and progress.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Accessibility -->
+      <section class="cs-section reveal-up" aria-labelledby="a11y-heading">
+        <span class="cs-section__label">Accessibility Deep Dive</span>
+        <h2 class="cs-section__title" id="a11y-heading">Designing for Everyone</h2>
+        <div class="cs-section__body">
+          <p>
+            Mental health challenges disproportionately affect people who also experience disabilities.
+            Accessibility wasn't a checkbox — it was a core design value from day one.
+          </p>
+        </div>
+        <div class="cs-grid-2" style="margin-top:28px;">
+          <div class="cs-card glass-card">
+            <h4>Visual Accessibility</h4>
+            <p>All text meets 4.5:1 contrast ratio minimum. Color is never the sole information carrier. Large, tappable touch targets (minimum 44×44px).</p>
+          </div>
+          <div class="cs-card glass-card">
+            <h4>Motion Accessibility</h4>
+            <p>All animations have a reduced-motion variant. Breathing exercises work via text and audio alone. No autoplay animations anywhere.</p>
+          </div>
+          <div class="cs-card glass-card">
+            <h4>Screen Reader Support</h4>
+            <p>Full VoiceOver and TalkBack support. Semantic heading structure. All interactive elements have descriptive labels. Focus management on modals.</p>
+          </div>
+          <div class="cs-card glass-card cs-accent-bg">
+            <h4>Cognitive Accessibility</h4>
+            <p>Simple, consistent language. Progressive disclosure — complex features never presented upfront. Always one clear action per screen.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Results -->
+      <section class="cs-section reveal-up" aria-labelledby="results-heading">
+        <span class="cs-section__label">05 — Results</span>
+        <h2 class="cs-section__title" id="results-heading">Concept Validation</h2>
+        <div class="cs-section__body">
+          <p>
+            15 users tested the prototype over 2 sessions. Measured task completion rate, Self-Assessment
+            Manikin (SAM) emotional response, and NPS-equivalent intent to use.
+          </p>
+        </div>
+        <div class="cs-results">
+          <div class="cs-result glass-card">
+            <span class="cs-result__value">93%</span>
+            <span class="cs-result__label">Task completion rate</span>
+          </div>
+          <div class="cs-result glass-card">
+            <span class="cs-result__value">8 min</span>
+            <span class="cs-result__label">Average daily use (simulated)</span>
+          </div>
+          <div class="cs-result glass-card">
+            <span class="cs-result__value">4.7/5</span>
+            <span class="cs-result__label">Emotional response (calm)</span>
+          </div>
+          <div class="cs-result glass-card">
+            <span class="cs-result__value">87%</span>
+            <span class="cs-result__label">Would use this daily</span>
+          </div>
+        </div>
+
+        <div class="cs-quote" style="margin-top:40px;">
+          <p>"I've downloaded like 8 wellness apps and deleted them all. This is the first one that doesn't make me feel like I'm failing at self-care."</p>
+          <cite>— Prototype tester, post-session feedback</cite>
+        </div>
+      </section>
+
+      <!-- Reflection -->
+      <section class="cs-section reveal-up" aria-labelledby="reflection-heading">
+        <span class="cs-section__label">06 — Reflection</span>
+        <h2 class="cs-section__title" id="reflection-heading">What This Taught Me</h2>
+        <div class="cs-section__body">
+          <p>
+            Mindflow challenged me to design <strong>against</strong> engagement optimization — a core
+            skill for responsible product design. The hardest decisions were removing features that
+            "made sense" but increased cognitive load (habit trackers, social features, content feeds).
+          </p>
+          <p>
+            This project deepened my understanding of <strong>accessible design as a creative constraint</strong>
+            that makes products better for everyone, not just users with disabilities. The reduced-motion
+            variants I built were often preferred by users without motion sensitivity.
+          </p>
+          <p>
+            <strong>Next steps:</strong> Test with users who have anxiety disorders specifically, explore
+            voice-first interaction mode for moments when typing feels like too much, and prototype the
+            onboarding flow for first-time users.
+          </p>
+        </div>
+      </section>
+
+      <!-- Navigation -->
+      <div style="display:flex; justify-content:space-between; align-items:center; padding-top:40px; border-top: 1px solid var(--glass-border);">
+        <a href="pool-service.html" class="btn btn--outline">← ClearPool</a>
+        <a href="../index.html#contact" class="btn btn--primary">Work Together →</a>
+      </div>
+
+    </div>
+  </main>
+
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer__content">
+        <div class="footer__left">
+          <span class="footer__logo">EV</span>
+          <p>Eduardo Ventura &middot; UX/UI Designer + Frontend Developer</p>
+        </div>
+        <div class="footer__right">
+          <span>Crafted with intention &middot; 2025</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../js/main.js"></script>
+</body>
+</html>

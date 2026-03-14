@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="StepForward — UX Case Study by Eduardo Ventura. Sustainable sneaker e-commerce mobile app design." />
+  <title>StepForward — Case Study | Eduardo Ventura</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/animations.css" />
+  <link rel="stylesheet" href="../css/style.css" />
+  <style>
+    .cs-accent { color: #22c55e; }
+    .cs-accent-bg { background: rgba(34, 197, 94, 0.08); border-color: rgba(34, 197, 94, 0.2); }
+    .cs-hero { background: linear-gradient(135deg, rgba(34,197,94,0.06) 0%, rgba(0,229,255,0.04) 100%); }
+    .cs-result { border-color: rgba(34,197,94,0.2); background: rgba(34,197,94,0.04); }
+    .cs-result__value { color: #22c55e; }
+    .cs-quote { border-left-color: #22c55e; background: rgba(34,197,94,0.06); }
+  </style>
+</head>
+<body>
+
+  <div class="cursor" id="cursor" aria-hidden="true"></div>
+  <div class="cursor-follower" id="cursor-follower" aria-hidden="true"></div>
+
+  <nav class="nav scrolled" id="nav" role="navigation" aria-label="Main navigation">
+    <div class="nav__container">
+      <a href="../index.html" class="nav__logo" aria-label="Back to portfolio">
+        <span class="nav__logo-dot" aria-hidden="true"></span>
+        <span>EV</span>
+      </a>
+      <div style="display:flex; align-items:center; gap:16px;">
+        <a href="../index.html#work" class="btn btn--outline" style="font-size:0.82rem; padding:8px 18px;">← All Work</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section class="cs-hero section" style="padding-top: calc(var(--nav-h) + 40px);">
+    <div class="hero__bg-orbs" aria-hidden="true">
+      <div class="orb orb--1" style="background:#22c55e;"></div>
+      <div class="orb orb--2"></div>
+    </div>
+    <div class="container">
+      <a href="../index.html#work" class="cs-back">
+        <svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M11 7H3M6 3L2 7l4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        Back to work
+      </a>
+      <div class="cs-hero__meta">
+        <span class="tag">Mobile App</span>
+        <span class="tag">E-Commerce</span>
+        <span class="tag">UX Research</span>
+        <span class="tag">Interaction Design</span>
+      </div>
+      <h1 class="cs-hero__title">StepForward</h1>
+      <p class="cs-hero__desc">
+        A sustainable sneaker e-commerce mobile app designed for eco-conscious Gen Z shoppers.
+        Reimagining how people discover, evaluate, and purchase sustainable footwear.
+      </p>
+      <div class="cs-hero__stats" role="list" aria-label="Project outcomes">
+        <div role="listitem">
+          <span class="cs-stat__value cs-accent">40%</span>
+          <span class="cs-stat__label">Faster checkout flow</span>
+        </div>
+        <div role="listitem">
+          <span class="cs-stat__value cs-accent">4.8/5</span>
+          <span class="cs-stat__label">Usability score</span>
+        </div>
+        <div role="listitem">
+          <span class="cs-stat__value cs-accent">3×</span>
+          <span class="cs-stat__label">Engagement lift</span>
+        </div>
+        <div role="listitem">
+          <span class="cs-stat__value cs-accent">12 wks</span>
+          <span class="cs-stat__label">Project duration</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Content -->
+  <main class="cs-content" id="main-content">
+    <div class="container" style="max-width: 860px;">
+
+      <!-- Overview -->
+      <section class="cs-section reveal-up" aria-labelledby="overview-heading">
+        <span class="cs-section__label">Overview</span>
+        <h2 class="cs-section__title" id="overview-heading">The Challenge</h2>
+        <div class="cs-section__body">
+          <p>
+            Young, eco-conscious consumers (ages 18–28) care deeply about sustainability — but shopping for
+            sustainable sneakers online is a fragmented, frustrating experience. Existing platforms either
+            look clinical and preachy, or bury sustainability information in product descriptions no one reads.
+          </p>
+          <p>
+            The goal: design a mobile-first e-commerce experience that makes sustainable choices <strong>effortless,
+            visually exciting, and socially connected</strong> — without sacrificing conversion performance.
+          </p>
+        </div>
+        <div class="cs-grid-2" style="margin-top:32px;">
+          <div class="cs-card glass-card">
+            <h4>My Role</h4>
+            <p>Lead UX Designer — end-to-end: research, IA, wireframes, prototyping, usability testing, and final handoff.</p>
+          </div>
+          <div class="cs-card glass-card">
+            <h4>Timeline &amp; Tools</h4>
+            <p>12 weeks · Figma, Maze (usability testing), Miro (journey maps), Notion (research synthesis)</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Problem -->
+      <section class="cs-section reveal-up" aria-labelledby="problem-heading">
+        <span class="cs-section__label">01 — Problem</span>
+        <h2 class="cs-section__title" id="problem-heading">Why Shoppers Abandon</h2>
+        <div class="cs-section__body">
+          <p>
+            A competitive audit of 6 sustainable footwear platforms revealed consistent pain points:
+            overwhelming filter systems, hidden sustainability data, checkout flows averaging 7+ steps,
+            and zero social proof beyond star ratings.
+          </p>
+        </div>
+        <div class="cs-quote">
+          <p>"I want to buy sustainable shoes but I spend 30 minutes trying to figure out if a brand is actually eco-friendly, or just marketing."</p>
+          <cite>— User interview participant, 23, UX Research</cite>
+        </div>
+        <div class="cs-grid-2">
+          <div class="cs-card glass-card">
+            <h4>User Pain Points</h4>
+            <p>No clear sustainability scoring, hard to compare products, checkout too long, no community validation.</p>
+          </div>
+          <div class="cs-card glass-card">
+            <h4>Business Pain Points</h4>
+            <p>High cart abandonment (~72%), low repeat purchase rate, poor brand differentiation, weak social sharing.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Research -->
+      <section class="cs-section reveal-up" aria-labelledby="research-heading">
+        <span class="cs-section__label">02 — Research</span>
+        <h2 class="cs-section__title" id="research-heading">Understanding the User</h2>
+        <div class="cs-section__body">
+          <p>
+            Conducted <strong>8 moderated user interviews</strong> (ages 19–27), a survey of <strong>64 participants</strong>,
+            and a competitive benchmark of 6 platforms. Key themes emerged through affinity mapping in Miro.
+          </p>
+          <p>
+            Users consistently described wanting <strong>"guilt-free shopping"</strong> — they wanted to feel
+            informed, not lectured. Social features (sharing wishlists, seeing what friends buy) were rated
+            highly desirable by 78% of survey respondents.
+          </p>
+        </div>
+
+        <div class="cs-grid-2" style="margin-top:28px;">
+          <div class="cs-card glass-card cs-accent-bg">
+            <h4>Primary Persona: "Aware Ariana"</h4>
+            <p>Age 24, graphic designer, shops 2–3x per month online. Values transparency, aesthetics, and peer validation. Frustrated by greenwashing.</p>
+          </div>
+          <div class="cs-card glass-card">
+            <h4>Secondary Persona: "Curious Carlos"</h4>
+            <p>Age 20, student, new to sustainable living. Wants to start buying better but needs guidance. Price-sensitive but values-driven.</p>
+          </div>
+        </div>
+
+        <div class="cs-quote" style="margin-top:32px;">
+          <p>"If I can see a product's impact score at a glance — like nutrition labels on food — I'll make better choices without even thinking about it."</p>
+          <cite>— Survey respondent, insight that shaped the EcoScore feature</cite>
+        </div>
+      </section>
+
+      <!-- Process -->
+      <section class="cs-section reveal-up" aria-labelledby="process-heading">
+        <span class="cs-section__label">03 — Process</span>
+        <h2 class="cs-section__title" id="process-heading">From Insight to Interface</h2>
+        <div class="cs-section__body">
+          <p>
+            I mapped a complete user journey, identified 4 critical touchpoints to redesign, and prioritized
+            features using a MoSCoW matrix. The information architecture was restructured around three core
+            user goals: discover, evaluate, decide.
+          </p>
+        </div>
+
+        <div class="cs-process-steps">
+          <div class="cs-step glass-card">
+            <span class="cs-step__number">STEP 01</span>
+            <h4>User Journey Mapping</h4>
+            <p>Mapped current-state journey, identified drop-off points and emotional lows.</p>
+          </div>
+          <div class="cs-step glass-card">
+            <span class="cs-step__number">STEP 02</span>
+            <h4>IA Restructure</h4>
+            <p>Rebuilt navigation around discovery, impact, and community — not product categories.</p>
+          </div>
+          <div class="cs-step glass-card">
+            <span class="cs-step__number">STEP 03</span>
+            <h4>Wireframing</h4>
+            <p>Low-fi wireframes in Figma. Focused on EcoScore placement and streamlined checkout.</p>
+          </div>
+          <div class="cs-step glass-card">
+            <span class="cs-step__number">STEP 04</span>
+            <h4>Prototype</h4>
+            <p>High-fidelity prototype with AR try-on flow, wishlists, and 3-step checkout.</p>
+          </div>
+          <div class="cs-step glass-card">
+            <span class="cs-step__number">STEP 05</span>
+            <h4>Usability Testing</h4>
+            <p>Tested with 10 users via Maze. 3 rounds of iteration based on findings.</p>
+          </div>
+          <div class="cs-step glass-card">
+            <span class="cs-step__number">STEP 06</span>
+            <h4>Design System</h4>
+            <p>Built a component library with tokens for the development handoff.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Solution -->
+      <section class="cs-section reveal-up" aria-labelledby="solution-heading">
+        <span class="cs-section__label">04 — Solution</span>
+        <h2 class="cs-section__title" id="solution-heading">Key Design Decisions</h2>
+        <div class="cs-section__body">
+          <p>
+            The final design centers on three core features that directly address research insights:
+          </p>
+        </div>
+
+        <div class="cs-grid-2" style="margin-top:28px;">
+          <div class="cs-card glass-card cs-accent-bg">
+            <h4>🌱 EcoScore Badge</h4>
+            <p>A persistent sustainability rating (A–F) on every product card. Breaks down materials, carbon footprint, and ethical labor. No greenwashing — verified data only.</p>
+          </div>
+          <div class="cs-card glass-card cs-accent-bg">
+            <h4>👟 AR Try-On</h4>
+            <p>In-app augmented reality try-on using the device camera. Reduces return rate and builds purchase confidence for an unfamiliar product category.</p>
+          </div>
+          <div class="cs-card glass-card">
+            <h4>💚 Wishlist Sharing</h4>
+            <p>Social wishlist feature — share collections with friends, see what your network is buying. Peer validation reduced decision anxiety significantly.</p>
+          </div>
+          <div class="cs-card glass-card">
+            <h4>⚡ 3-Step Checkout</h4>
+            <p>Streamlined from 7 steps to 3: address → payment → confirm. Smart defaults, saved payment, and Apple/Google Pay integration.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Results -->
+      <section class="cs-section reveal-up" aria-labelledby="results-heading">
+        <span class="cs-section__label">05 — Results</span>
+        <h2 class="cs-section__title" id="results-heading">Outcomes &amp; Impact</h2>
+        <div class="cs-section__body">
+          <p>
+            After 3 rounds of usability testing with 10 participants each, the final prototype
+            consistently outperformed the competitive baseline across all key metrics.
+          </p>
+        </div>
+        <div class="cs-results">
+          <div class="cs-result glass-card">
+            <span class="cs-result__value">40%</span>
+            <span class="cs-result__label">Reduction in checkout completion time</span>
+          </div>
+          <div class="cs-result glass-card">
+            <span class="cs-result__value">4.8/5</span>
+            <span class="cs-result__label">System Usability Scale score</span>
+          </div>
+          <div class="cs-result glass-card">
+            <span class="cs-result__value">3×</span>
+            <span class="cs-result__label">Increase in social sharing intent</span>
+          </div>
+          <div class="cs-result glass-card">
+            <span class="cs-result__value">91%</span>
+            <span class="cs-result__label">Task completion rate</span>
+          </div>
+        </div>
+
+        <div class="cs-quote" style="margin-top: 40px;">
+          <p>"This feels like it was designed for me. The EcoScore thing is genius — I would never go back to shopping without it."</p>
+          <cite>— Usability testing participant, final round</cite>
+        </div>
+      </section>
+
+      <!-- Reflection -->
+      <section class="cs-section reveal-up" aria-labelledby="reflection-heading">
+        <span class="cs-section__label">06 — Reflection</span>
+        <h2 class="cs-section__title" id="reflection-heading">What I Learned</h2>
+        <div class="cs-section__body">
+          <p>
+            This project reinforced how critical early user research is. The EcoScore feature — which became
+            the most-loved aspect of the app — only emerged from the second round of interviews. Had I gone
+            straight to wireframes, I would have missed it entirely.
+          </p>
+          <p>
+            I also learned that sustainability features work best when they are <strong>ambient and informative</strong>,
+            not intrusive or moralistic. Design can guide behavior gently without lecturing.
+          </p>
+          <p>
+            <strong>Next steps:</strong> Prototype the onboarding flow, test AR try-on performance on low-end devices,
+            and explore a filter-by-EcoScore discovery mode.
+          </p>
+        </div>
+      </section>
+
+      <!-- Navigation -->
+      <div style="display:flex; justify-content:space-between; align-items:center; padding-top:40px; border-top: 1px solid var(--glass-border);">
+        <a href="../index.html#work" class="btn btn--outline">← All Case Studies</a>
+        <a href="pool-service.html" class="btn btn--primary">
+          Next: ClearPool →
+        </a>
+      </div>
+
+    </div>
+  </main>
+
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer__content">
+        <div class="footer__left">
+          <span class="footer__logo">EV</span>
+          <p>Eduardo Ventura &middot; UX/UI Designer + Frontend Developer</p>
+        </div>
+        <div class="footer__right">
+          <span>Crafted with intention &middot; 2025</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../js/main.js"></script>
+</body>
+</html>
